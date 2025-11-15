@@ -1,0 +1,269 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Home{%endblock%}
+
+{% block body %}
+    <!-- Hero -->
+    <section id="slider" class="hero p-0 odd">
+        <div class="swiper-container full-slider featured animation slider-h-100">
+            <div class="swiper-wrapper">
+
+                <!-- Item 1 -->
+                <div class="swiper-slide slide-center">
+                    <img data-aos="zoom-out-up" data-aos-delay="800"
+                         src="{{ asset('assets/images/trod_banner-1.webp') }}" class="hero-image" alt="TROD Hero Image">
+                    <div class="slide-content row" data-mask-768="50">
+                        <div class="col-12 d-flex inner">
+                            <div class="left align-self-center text-center text-md-left">
+                                <h1 data-aos="zoom-out-up" data-aos-delay="400" class="title effect-static-text">
+                                    Committed To Preaching The Message of Jesus Christ.</h1>
+                                <p data-aos="zoom-out-up" data-aos-delay="800" class="description">Empowered by faith,
+                                    we strive to spread hope and truth through meaningful outreach and unwavering
+                                    dedication.</p>
+                                <a href="#" data-aos="zoom-out-up" data-aos-delay="1200"
+                                   class="smooth-anchor ml-auto mr-auto ml-md-0 mt-4 btn dark-button"><i
+                                            class="icon-info"></i>ABOUT US</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="swiper-slide slide-center">
+                    <img data-aos="zoom-out-up" data-aos-delay="800"
+                         src="{{ asset('assets/images/trod_banner-2.webp') }}" class="hero-image" alt="TROD Hero Image">
+                    <div class="slide-content row" data-mask-768="50">
+                        <div class="col-12 d-flex inner">
+                            <div class="left align-self-center text-center text-md-left">
+                                <h2 data-aos="zoom-out-up" data-aos-delay="400" class="title effect-static-text">
+                                    Committed To Sharing Love With Our Community.</h2>
+                                <p data-aos="zoom-out-up" data-aos-delay="800" class="description">Through compassion,
+                                    service, and unity, we aim to uplift lives and make a lasting impact in every heart
+                                    we reach.</p>
+                                <a href="#" data-aos="zoom-out-up" data-aos-delay="1200"
+                                   class="smooth-anchor ml-auto mr-auto ml-md-0 mt-4 btn dark-button"><i
+                                            class="icon-info"></i>ABOUT US</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="swiper-slide slide-center">
+                    <img data-aos="zoom-out-up" data-aos-delay="800"
+                         src="{{ asset('assets/images/trod_banner-3.webp') }}" class="hero-image" alt="TROD Hero Image">
+                    <div class="slide-content row" data-mask-768="50">
+                        <div class="col-12 d-flex inner">
+                            <div class="left align-self-center text-center text-md-left">
+                                <h2 data-aos="zoom-out-up" data-aos-delay="400" class="title effect-static-text">
+                                    Committed To Re-awakening Our Prayer Altar.</h2>
+                                <p data-aos="zoom-out-up" data-aos-delay="800" class="description">We are devoted to
+                                    restoring a deeper connection with God through consistent, fervent, and Spirit-led
+                                    prayer.</p>
+                                <a href="#" data-aos="zoom-out-up" data-aos-delay="1200"
+                                   class="smooth-anchor ml-auto mr-auto ml-md-0 mt-4 btn dark-button"><i
+                                            class="icon-info"></i>ABOUT US</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- About [image] -->
+    <section id="about" class="section-1 odd highlights image-right">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 align-self-center text-center text-md-left">
+                    <div class="row intro">
+                        <div class="col-12 p-0">
+                            <h2 class="featured alt">The Root of David</h2>
+                            <p>The Root of David also known as TROD is committed to re-awaking the prayer altar of believer, sharing love with our community, preaching the message of Jesus Christ and His kingdom. </p>
+                        </div>
+                    </div>
+                    <div class="row items">
+                        <div class="col-12 p-0">
+                            <div class="row item">
+                                <div class="col-12 col-md-2 align-self-center">
+                                    <i class="icon icon-arrow-right-circle"></i>
+                                </div>
+                                <div class="col-12 col-md-9 align-self-center">
+                                    <h4>Vision</h4>
+                                    <p>That The will of God be done on earth as it is in heaven.</p>
+                                </div>
+                            </div>
+                            <div class="row item">
+                                <div class="col-12 col-md-2 align-self-center">
+                                    <i class="icon icon-briefcase"></i>
+                                </div>
+                                <div class="col-12 col-md-9 align-self-center">
+                                    <h4>Mission</h4>
+                                    <p>Preach the gospel of Jesus Christ to our community.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery col-12 col-md-6">
+                    <img src="{{ asset('assets/images/trod-pics-8.webp') }}" class="fit-image img-thumbnail"
+                         alt="About Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About [video] -->
+    <section id="video" class="section-2 odd highlights image-left">
+        <div class="container">
+            <div class="row">
+                <div class="gallery col-12 col-md-6">
+                    <a data-poster="assets/images/trod_worship.png" href="#">
+                        <div class="mask-radius"></div>
+                        <img src="{{ asset('assets/images/trod_worship.webp') }}" class="fit-image" alt="Worship">
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 pl-md-5 align-self-center text-center text-md-left">
+                    <div class="row intro">
+                        <div class="col-12 p-0">
+                            <h2 class="featured alt">Our Worship Times</h2>
+                            <p>The Root of David also known as TROD is a Christian fellowship group committed to sharing love with our community, preaching the message of Jesus Christ and His kingdom.</p>
+                        </div>
+                    </div>
+                    <div class="row items">
+                        <div class="col-12 p-0">
+                            <div class="row item">
+                                <div class="col-12 col-md-2 align-self-center">
+                                    <i class="icon icon-arrow-right-circle"></i>
+                                </div>
+                                <div class="col-12 col-md-9 align-self-center">
+                                    <h4>Sunday Service Live!</h4>
+                                    <p>Every Sunday @ 10:15am.</p>
+                                </div>
+                            </div>
+                            <div class="row item">
+                                <div class="col-12 col-md-2 align-self-center">
+                                    <i class="icon icon-arrow-right-circle"></i>
+                                </div>
+                                <div class="col-12 col-md-9 align-self-center">
+                                    <h4>Wednesday Evening With Jesus!</h4>
+                                    <p>Every Wednesday @ 06:30pm.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscribe -->
+    <section id="subscribe" class="section-6 odd subscribe">
+        <div class="container smaller">
+            <div class="row text-center intro">
+                <div class="col-12">
+                    <h2>Newsletter</h2>
+                    <p class="text-max-800">Subscribe to our newsletter and follow our activities closely.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 p-0">
+                    <form action="" id="leverage-subscribe" class="row m-auto items">
+                        <input type="hidden" name="section" value="leverage_subscribe">
+
+                        <div class="col-12 col-lg-5 m-lg-0 input-group align-self-center item">
+                            <input type="text" name="name" class="form-control field-name" placeholder="Name">
+                        </div>
+                        <div class="col-12 col-lg-5 m-lg-0 input-group align-self-center item">
+                            <input type="email" name="email" class="form-control field-email" placeholder="Email">
+                        </div>
+                        <div class="col-12 col-lg-2 m-lg-0 input-group align-self-center item">
+                            <button type="submit" class="btn primary-button w-100" disabled>SUBSCRIBE</button>
+                        </div>
+                        <div class="col-12 text-center">
+                            <span class="form-alert mt-5 mb-0"></span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-7 odd form featured">
+        <div class="container">
+            <form action="" id="leverage-form" class="multi-step-form">
+
+                <div class="row">
+                    <div class="col-12 col-md-6 align-self-start text-center text-md-left">
+
+                        <!-- Steps Message -->
+                        <div class="row intro form-content">
+                            <div class="col-12 p-0">
+
+                                <!-- Step Title -->
+                                <div class="step-title">
+                                    <h2 class="featured alt">Send Us A Message?</h2>
+                                    <p>Don't wait until tomorrow. Talk to us today.</p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Steps Group -->
+                        <div class="row text-center form-content">
+                            <div class="col-12 p-0">
+
+                                <!-- Group 1 -->
+                                <fieldset class="step-group">
+                                    <div class="row">
+                                        <div class="col-6 input-group p-0">
+                                            <input type="text" name="name" data-minlength="3"
+                                                   class="form-control field-name" placeholder="Name">
+                                        </div>
+                                        <div class="col-6 input-group p-0">
+                                            <input type="email" name="email" data-minlength="3"
+                                                   class="form-control field-email" placeholder="Email">
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-12 input-group p-0">
+                                            <input type="text" name="phone" data-minlength="3"
+                                                   class="form-control field-phone" placeholder="Phone">
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-12 input-group p-0">
+                                            <textarea name="message" class="form-control" rows="3"
+                                                      placeholder="Enter Your Message" required=""></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 input-group p-0">
+                                        <button type="submit" class="step-next btn primary-button" disabled>SUBMIT <i
+                                                    class="icon-arrow-right-circle left"></i></button>
+                                    </div>
+                                </fieldset>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-images col-12 col-md-6 pl-md-5 d-none d-md-block">
+
+                        <!-- Step 1 -->
+                        <div class="gallery">
+                            <a class="step-image" data-poster="assets/images/about-8.jpg" href="#">
+                                <div class="mask-radius"></div>
+                                <img src="{{ asset('assets/images/trod_contact.webp') }}"
+                                     class="fit-image img-thumbnail" alt="Contact Us">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+{% endblock %}

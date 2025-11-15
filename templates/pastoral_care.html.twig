@@ -1,0 +1,357 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Pastoral Care{% endblock %}
+
+{% block body %}
+
+    <!-- HERO SECTION -->
+    <section class="trod-hero">
+        <div class="trod-hero-overlay"></div>
+        <div class="trod-hero-content text-center">
+            <h1>Pastoral Care</h1>
+        </div>
+    </section>
+
+    <!-- MAIN SECTION -->
+    <section class="trod-about-main">
+        <div class="container text-center">
+
+            <h2 class="trod-about-title">How We Support You</h2>
+            <p class="trod-about-text">
+                The Root of David Ministry is committed to walking alongside individuals and families through
+                every season of life — offering encouragement, prayer, biblical guidance and emotional support.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- CARE CATEGORIES -->
+    <!-- CARE CATEGORIES -->
+    <section class="trod-ministries-section">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="trod-ministries-title">Pastoral Care Services</h2>
+                <p class="trod-ministries-subtitle">
+                    Explore the areas where our Pastoral Team is ready to serve you and your family.
+                </p>
+            </div>
+
+            <!-- COUNSELING -->
+            <div class="row align-items-center mb-5">
+                <div class="col-md-4">
+                    <div class="trod-ministry-img-wrapper" style="height: 260px;">
+                        <img src="{{ asset('assets/images/counselling.jpg') }}" alt="">
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <h3 class="mb-3">Counseling</h3>
+
+                    <p>The Counseling Ministry serves the body of The Root of David Church by providing biblically based,
+                        Christ-centered counseling in all areas of Christian life. The The Root of David Counseling Team
+                        provides counseling for Pre-marital, Marital, Family and Life Issues.</p>
+                    <p>
+                        As church counsellors, we are not professionals, licensed psychologists, or psychiatrists.
+                        We simply offer Christian counseling based on the Word of God, and an opportunity for prayer
+                        led by the Holy Spirit.
+                    </p>
+                    <button class="btn trod-join-btn mt-3" data-toggle="modal" data-target="#counselingModal">
+                        Apply for Counseling
+                    </button>
+                </div>
+                <div class="col-md-12"><hr/></div>
+            </div>
+
+            <!-- CHILD DEDICATION -->
+            <div class="row align-items-center mb-5">
+                <div class="col-md-4">
+                    <div class="trod-ministry-img-wrapper" style="height: 260px;">
+                        <img src="{{ asset('assets/images/child-dedication.jpg') }}" alt="">
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <h3 class="mb-3">Child Dedication</h3>
+                    <p>
+                        Child Dedication is a special moment when parents, grandparents and guardians make a public
+                        statement of faith to raise their child under God’s wisdom, according to the Bible.</p>
+                    <p>This decision shows that you recognize your child is a gift from the Lord and you are
+                        committing yourself to be an example of Jesus in their life.
+                    </p>
+                    <button class="btn trod-join-btn mt-3" data-toggle="modal" data-target="#childModal">
+                        Dedicate My Child
+                    </button>
+                </div>
+                <div class="col-md-12"><hr/></div>
+            </div>
+
+            <!-- HOSPITAL VISITS -->
+            <div class="row align-items-center mb-5">
+                <div class="col-md-4">
+                    <div class="trod-ministry-img-wrapper" style="height: 260px;">
+                        <img src="{{ asset('assets/images/hospital-visit.jpg') }}" alt="">
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <h3 class="mb-3">Hospital Visits</h3>
+                    <p>
+                        Being in the hospital or a rehab center can be a difficult time for patients and families alike.
+                        Our hospital visitation team is available to visit, pray and come alongside you or your
+                        loved one along the journey. They are trained to maintain medical confidentiality and respect
+                        the patient’s privacy in all situations.
+                    </p>
+                    <p>
+                        If you would like to request a hospital visit, please fill out the form below.
+                        A Hospital Visitation Ministry Team member will be notified and a visit will be scheduled.
+                    </p>
+                    <button class="btn trod-join-btn mt-3" data-toggle="modal" data-target="#hospitalModal">
+                        Request Hospital Visit
+                    </button>
+                </div>
+                <div class="col-md-12"><hr/></div>
+            </div>
+
+            <!-- WEDDINGS -->
+            <div class="row align-items-center mb-5">
+                <div class="col-md-4">
+                    <div class="trod-ministry-img-wrapper" style="height: 260px;">
+                        <img src="{{ asset('assets/images/weddings.jpg') }}" alt="">
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <h3 class="mb-3">Weddings</h3>
+                    <p>
+                        Couples that wish to marry at the church facilities must consider The Root of David Church their
+                        home church and complete the premarital preparation classes through our Counseling Ministry.
+                        Once completed, a counselor will review the guidelines and connect the couple to a wedding
+                        coordinator that will help in planning the wedding according to the church procedures.
+                    </p>
+                    <button class="btn trod-join-btn mt-3" data-toggle="modal" data-target="#weddingModal">
+                        Apply for Wedding
+                    </button>
+                </div>
+                <div class="col-md-12"><hr/></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PARALLAX DIVIDER (OPTIONAL) -->
+    <section class="trod-divider-section">
+        <div class="trod-divider-overlay"></div>
+        <div class="trod-divider-content">
+            <h2>Captured Encounters</h2>
+            <p>Testimonies, worship moments & transformation.</p>
+        </div>
+        <div class="trod-divider-bottom"></div>
+    </section>
+
+    <!-- JOIN US THIS SUNDAY — Visit Qatar Style -->
+    <section class="trod-join-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- IMAGE (LEFT) -->
+                <div class="col-md-6 mb-4">
+                    <img src="{{ asset("assets/images/trod-pics-1.webp") }}"
+                         alt="Join Us"
+                         class="trod-join-img">
+                </div>
+
+                <!-- TEXT (RIGHT) -->
+                <div class="col-md-6">
+                    <h2 class="trod-join-title">Join Us This Sunday</h2>
+                    <p class="trod-join-text">
+                        Experience God’s presence like never before.
+                        Our Sunday service is a time of worship, prayer, and deep encounters with God's Word.
+                        You are warmly invited — come and be blessed!
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- --------------------  MODALS  -------------------- -->
+    <!-- COUNSELING MODAL -->
+    <div class="modal fade" id="counselingModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content p-4">
+                <h3 class="mb-3">Counseling Application</h3>
+
+                <form>
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label>Your Name</label>
+                            <input type="text" class="form-control trod-input" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Email</label>
+                            <input type="email" class="form-control trod-input" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Phone Number</label>
+                            <input type="text" class="form-control trod-input" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Type of Counseling</label>
+                            <select class="form-control trod-input" required>
+                                <option disabled selected>Select type</option>
+                                <option>Pre-Marital</option>
+                                <option>Marital</option>
+                                <option>Family Life</option>
+                                <option>Personal Life</option>
+                                <option>Children</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-12 mb-3">
+                            <label>Brief Description</label>
+                            <textarea class="form-control trod-input" rows="3"></textarea>
+                        </div>
+
+                    </div>
+                    <button class="btn trod-join-btn mt-2" disabled>Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- CHILD DEDICATION MODAL -->
+    <div class="modal fade" id="childModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content p-4">
+
+                <h3 class="mb-3">Child Dedication Application</h3>
+
+                <form>
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label>Parent/Guardian Name</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Child's Name</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Email</label>
+                            <input type="email" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Phone</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-12 mb-3">
+                            <label>Any Additional Information</label>
+                            <textarea rows="3" class="form-control trod-input"></textarea>
+                        </div>
+
+                    </div>
+
+                    <button class="btn trod-join-btn" disabled>Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- HOSPITAL VISIT MODAL -->
+    <div class="modal fade" id="hospitalModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content p-4">
+
+                <h3 class="mb-3">Hospital Visit Request</h3>
+
+                <form>
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label>Your Name</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Phone Number</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-12 mb-3">
+                            <label>Hospital Address</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Visiting Time</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-12 mb-3">
+                            <label>Additional Details</label>
+                            <textarea rows="3" class="form-control trod-input"></textarea>
+                        </div>
+
+                    </div>
+
+                    <button class="btn trod-join-btn" disabled>Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- WEDDING MODAL -->
+    <div class="modal fade" id="weddingModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content p-4">
+
+                <h3 class="mb-3">Wedding Application</h3>
+
+                <form>
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label>Your Name</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Partner's Name</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Email</label>
+                            <input type="email" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Phone</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="col-md-12 mb-3">
+                            <label>Additional Details</label>
+                            <textarea class="form-control trod-input" rows="3"></textarea>
+                        </div>
+
+                    </div>
+
+                    <button class="btn trod-join-btn" disabled>Submit Application</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+{% endblock %}

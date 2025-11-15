@@ -1,0 +1,150 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Contact Us{% endblock %}
+
+{% block body %}
+
+    <!-- HERO SECTION -->
+    <section class="trod-hero">
+        <div class="trod-hero-overlay"></div>
+        <div class="trod-hero-content text-center">
+            <h1>Contact Us</h1>
+        </div>
+    </section>
+
+    <!-- CONTACT INFO SECTION -->
+    <section class="trod-contact-section">
+        <div class="container">
+
+            <!-- Titles -->
+            <div class="text-center mb-5">
+                <h2 class="trod-contact-title">Get In Touch</h2>
+                <p class="trod-contact-subtitle">
+                    We're here to assist, pray with you, and welcome you into our family at The Root of David Ministry.
+                </p>
+            </div>
+
+            <!-- CONTACT CARDS -->
+            <div class="row justify-content-center g-4">
+
+                <div class="col-md-4">
+                    <div class="trod-contact-card">
+                        <div class="trod-contact-icon">
+                            <i class="icon-phone"></i>
+                        </div>
+                        <h4>Phone</h4>
+                        <p>07534 134056</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="trod-contact-card">
+                        <div class="trod-contact-icon">
+                            <i class="icon-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>hello@therootofdavid.co.uk</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="trod-contact-card">
+                        <div class="trod-contact-icon">
+                            <i class="icon-location-pin"></i>
+                        </div>
+                        <h4>Our Address</h4>
+                        <p>Unit 30, Campus Road, <br/>ListerHill Science Park, BD7 1HR</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="trod-form-section" style="padding-top: 0px !important;">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- FORM -->
+                <div class="col-md-6 mb-5">
+
+                    <h3 class="trod-form-title mb-4">Send Us a Message</h3>
+
+                    <form method="post" action="#">
+                        <div class="form-group mb-3">
+                            <label>Your Name</label>
+                            <input type="text" class="form-control trod-input" required>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label>Your Email</label>
+                            <input type="email" class="form-control trod-input" required>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label>Phone Number</label>
+                            <input type="text" class="form-control trod-input">
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label>Your Message</label>
+                            <textarea class="form-control trod-input" rows="3" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn trod-submit-btn" disabled>Send Message</button>
+                    </form>
+
+                </div>
+
+                <!-- GOOGLE MAP -->
+                <div class="col-md-6">
+                    <div class="trod-map-wrapper">
+                        <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2966.034974527077!2d-1.7700859845745667!3d53.79372074934761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487bdfc3d5cdd9b9%3A0x8b08d4a6e5f3a34c!2sListerhills%20Science%20Park!5e0!3m2!1sen!2suk!4v1700000000000"
+                                width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PARALLAX DIVIDER (OPTIONAL) -->
+    <section class="trod-divider-section">
+        <div class="trod-divider-overlay"></div>
+        <div class="trod-divider-content">
+            <h2>Captured Encounters</h2>
+            <p>Testimonies, worship moments & transformation.</p>
+        </div>
+        <div class="trod-divider-bottom"></div>
+    </section>
+
+    <!-- JOIN US THIS SUNDAY — Visit Qatar Style -->
+    <section class="trod-join-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- IMAGE (LEFT) -->
+                <div class="col-md-6 mb-4">
+                    <img src="{{ asset("assets/images/trod-pics-1.webp") }}"
+                         alt="Join Us"
+                         class="trod-join-img">
+                </div>
+
+                <!-- TEXT (RIGHT) -->
+                <div class="col-md-6">
+                    <h2 class="trod-join-title">Join Us This Sunday</h2>
+                    <p class="trod-join-text">
+                        Experience God’s presence like never before.
+                        Our Sunday service is a time of worship, prayer, and deep encounters with God's Word.
+                        You are warmly invited — come and be blessed!
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+{% endblock %}

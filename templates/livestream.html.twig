@@ -1,0 +1,107 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Livestream{% endblock %}
+
+{% block body %}
+
+    <!-- HERO SECTION -->
+    <section class="trod-hero">
+        <div class="trod-hero-overlay"></div>
+        <div class="trod-hero-content text-center">
+            <h1>Livestream</h1>
+        </div>
+    </section>
+
+    <!-- LIVESTREAM SECTION -->
+    <section class="trod-livestream-section">
+        <div class="container">
+
+            <!-- Title -->
+            <div class="text-center mb-5">
+                <h2 class="trod-live-title">Watch Live</h2>
+                <p class="trod-live-subtitle">
+                    Be part of our services as they happen — worship, prayer, and the Word of God streamed to you.
+                </p>
+            </div>
+
+            <!-- LIVESTREAM VIDEO CARD -->
+            <div class="trod-live-card">
+                <div class="ratio ratio-16x9" style="height: 700px">
+                    <!-- Replace YOUTUBE_URL with your live link -->
+                    <iframe width="1296" height="729" src="https://www.youtube.com/embed/DmmAfMY41Ck"
+                            title="THIRD ANNIVERSARY PRAISE NIGHT - 14/11/2025" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- UPCOMING SERVICES -->
+    <section class="trod-upcoming-section">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="trod-upcoming-title">Upcoming Livestreams</h2>
+                <p class="trod-upcoming-subtitle">
+                    Stay informed about our scheduled online broadcasts and livestreams.
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-4">
+                    <div class="trod-upcoming-card">
+                        <h4>Sunday Celebration Service Live</h4>
+                        <p class="time">Every Sunday — 10:15 AM</p>
+                        <p class="desc">Join us for a powerful time of worship, fellowship and the Word.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="trod-upcoming-card">
+                        <h4>Wednesday Evening With Jesus</h4>
+                        <p class="time">Every Wednesday — 06:30 PM</p>
+                        <p class="desc">A refreshing moment in His presence and time of deep prayer.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PARALLAX DIVIDER (OPTIONAL) -->
+    <section class="trod-divider-section">
+        <div class="trod-divider-overlay"></div>
+        <div class="trod-divider-content">
+            <h2>Captured Encounters</h2>
+            <p>Testimonies, worship moments & transformation.</p>
+        </div>
+        <div class="trod-divider-bottom"></div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="trod-join-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-6 mb-4">
+                    <img src="{{ asset("assets/images/trod-pics-1.webp") }}"
+                         class="trod-join-img" alt="">
+                </div>
+
+                <div class="col-md-6">
+                    <h2 class="trod-join-title">Join Us Live in Person</h2>
+                    <p class="trod-join-text">
+                        Experience the presence of God with us at our Sunday service and weekly gatherings.
+                        We look forward to welcoming you.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+{% endblock %}

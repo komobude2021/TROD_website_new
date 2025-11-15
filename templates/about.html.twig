@@ -1,0 +1,305 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}About Us{% endblock %}
+
+{% block stylesheet %}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+{% endblock %}
+
+{% block body %}
+    <!-- HERO SECTION -->
+    <section class="trod-hero">
+        <div class="trod-hero-overlay"></div>
+        <div class="trod-hero-content text-center">
+            <h1>About Us</h1>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION (Visit Qatar Style) -->
+    <section class="trod-about-main">
+        <div class="container text-center">
+            <h2 class="trod-about-title">About The Root of David (TROD)</h2>
+
+            <p class="trod-about-text">
+                A non-denominational Christian ministry Based in Bradford - England. Our mandate is to restore the
+                command of Jesus to the church that ‘Men must watch and pray always’. We are commissioned to pray
+                without ceasing for the souls of men and for the coming revival. England being strategic in the calendar
+                of God for the mission. The Root of David is a convergence of God’s end time army, an atmosphere of
+                genuine Christian worship.<br/><br/>
+
+                We strive to lift up Jesus that He may draw men to Himself. Our ultimate goal is to see believers in
+                whose life the will of God is done on earth as it is in heaven. Do you desire to find God or revive your
+                relationship with Jesus? Are you currently struggling with your prayer life as a Christian? Join us for
+                an outpouring of God’s word and the manifestation of His matchless power. Come and be the light in a
+                dark world.
+            </p>
+        </div>
+    </section>
+
+    <!-- TWO-IMAGE ROW (Visit Qatar Style) -->
+    <section class="trod-image-row">
+        <div class="container">
+            <div class="row justify-content-center">
+
+                <div class="col-md-6 mb-4">
+                    <img src="{{ asset("assets/images/trod-pics-4.webp") }}"
+                         class="trod-about-img" alt="TROD Ministry">
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <img src="{{ asset("assets/images/trod-pics-3.webp") }}"
+                         class="trod-about-img" alt="TROD Worship">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPARTMENT SLIDER (Visit Qatar Style – Rebuilt Correctly) -->
+    <section class="trod-dept-section">
+        <div class="container">
+
+            <!-- TITLE + DESCRIPTION -->
+            <div class="row mb-5">
+                <div class="col-md-8">
+                    <h2 class="trod-dept-title">Our Departments</h2>
+                    <p class="trod-dept-text">
+                        TROD is blessed with spirit-filled departments working together
+                        to serve God and expand His kingdom. Explore the ministries
+                        that power the work of God in our fellowship.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SLIDER (FULL WIDTH BELOW TEXT) -->
+            <div class="row">
+                <div class="col-12">
+
+                    <div class="swiper deptSwiper">
+
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide trod-dept-card">
+                                <img src="{{ asset('assets/images/trod-men.webp') }}">
+                                <div class="trod-dept-caption"><h4>Men Department</h4></div>
+                            </div>
+
+                            <div class="swiper-slide trod-dept-card">
+                                <img src="{{ asset('assets/images/trod-women.webp') }}">
+                                <div class="trod-dept-caption"><h4>Women Ministry</h4></div>
+                            </div>
+
+                            <div class="swiper-slide trod-dept-card">
+                                <img src="{{ asset('assets/images/trod-youth.webp') }}">
+                                <div class="trod-dept-caption"><h4>Youth Ministry</h4></div>
+                            </div>
+
+                            <div class="swiper-slide trod-dept-card">
+                                <img src="{{ asset('assets/images/trod-teens.webp') }}">
+                                <div class="trod-dept-caption"><h4>Teens Ministry</h4></div>
+                            </div>
+
+                            <div class="swiper-slide trod-dept-card">
+                                <img src="{{ asset('assets/images/trod-kids.webp') }}">
+                                <div class="trod-dept-caption"><h4>Children Ministry</h4></div>
+                            </div>
+
+                        </div>
+
+                        <div class="swiper-button-prev dept-arrow"></div>
+                        <div class="swiper-button-next dept-arrow"></div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- OUR STORY (Visit Qatar Inspired) -->
+    <section class="trod-story-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- IMAGE -->
+                <div class="col-md-6 mb-4">
+                    <div class="trod-story-img-wrapper">
+                        <img src="{{ asset('assets/images/trod-pics-6.webp') }}"
+                             class="trod-story-img"
+                             alt="Our Story" style="width: 100%">
+                    </div>
+                </div>
+
+                <!-- TEXT -->
+                <div class="col-md-6">
+                    <h2 class="trod-story-title">Our Story</h2>
+                    <p class="trod-story-text">
+                        TROD was birthed in Bradford, United Kingdom where the leaders got a direction from the LORD to
+                        raise an altar of prayer and worship for Him. Before then, Tim and Faith Obeta have spent over
+                        2 decades in church ministry serving in various leadership capacity. Both are lovers of Jesus
+                        Christ and committed to Spreading the saving message of Christ and his Kingdom.
+                    </p>
+
+                    <p class="trod-story-text">
+                        We want to see God's will done on earth as it’s done in heaven. Our call to service is that
+                        Christians must build a lifestyle of continuous prayer to survive the evil days of our time
+                        and serve the Lord faithfully.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PREMIUM FULL WIDTH DIVIDER (Visit Qatar Style) -->
+    <section class="trod-divider-section">
+        <div class="trod-divider-overlay"></div>
+
+        <div class="trod-divider-content">
+            <h2>Experience God’s Presence</h2>
+            <p>Where faith becomes a lifestyle and lives are transformed.</p>
+        </div>
+
+        <!-- Curved Bottom Shape -->
+        <div class="trod-divider-bottom"></div>
+    </section>
+
+    <!-- OUR PURPOSE (Visit Qatar Inspired) -->
+    <section class="trod-purpose-section">
+        <div class="container text-center">
+
+            <h2 class="trod-purpose-title">Our Purpose</h2>
+            <p class="trod-purpose-subtitle">
+                What drives us as a ministry — our vision, our assignment, and the values we live by.
+            </p>
+
+            <div class="row justify-content-center mt-5">
+
+                <div class="col-md-4 mb-4">
+                    <div class="purpose-card">
+                        <div class="purpose-icon">
+                            <i class="icon-eye"></i>
+                        </div>
+                        <h4>Vision</h4>
+                        <p>That God’s will be done on earth as it is in heaven.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="purpose-card">
+                        <div class="purpose-icon">
+                            <i class="icon-target"></i>
+                        </div>
+                        <h4>Mission</h4>
+                        <p>To preach the Gospel of Jesus Christ to our community and beyond.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="purpose-card">
+                        <div class="purpose-icon">
+                            <i class="icon-heart"></i>
+                        </div>
+                        <h4>Core Values</h4>
+                        <p>Prayer. Love. Holiness. Discipleship. Service.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- OUR MINISTRIES (Visit Qatar Inspired) -->
+    <section class="trod-ministries-section">
+        <div class="container">
+
+            <h2 class="trod-ministries-title text-center">Our Services</h2>
+            <p class="trod-ministries-subtitle text-center">
+                Life-transforming services that shape our spiritual family.
+            </p>
+
+            <div class="row mt-5 justify-content-center">
+
+                <div class="col-md-4 mb-5">
+                    <div class="trod-ministry-card">
+                        <div class="trod-ministry-img-wrapper">
+                            <img src="{{ asset("assets/images/trod-pics-2.webp") }}"
+                                 alt="Sunday Service">
+                        </div>
+                        <h4>Sunday Service</h4>
+                        <p>Every Sunday at 10:15am</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-5">
+                    <div class="trod-ministry-card">
+                        <div class="trod-ministry-img-wrapper">
+                            <img src="{{ asset("assets/images/trod-pics-5.webp") }}"
+                                 alt="Wednesday Night With Jesus">
+                        </div>
+                        <h4>Wednesday Night With Jesus</h4>
+                        <p>Every Friday at 06:30pm</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- JOIN US THIS SUNDAY — Visit Qatar Style -->
+    <section class="trod-join-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- IMAGE (LEFT) -->
+                <div class="col-md-6 mb-4">
+                    <img src="{{ asset("assets/images/trod-pics-1.webp") }}"
+                         alt="Join Us"
+                         class="trod-join-img">
+                </div>
+
+                <!-- TEXT (RIGHT) -->
+                <div class="col-md-6">
+                    <h2 class="trod-join-title">Join Us This Sunday</h2>
+                    <p class="trod-join-text">
+                        Experience God’s presence like never before.
+                        Our Sunday service is a time of worship, prayer, and deep encounters with God's Word.
+                        You are warmly invited — come and be blessed!
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+{% endblock %}
+
+{% block javascript %}
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    const deptSwiper = new Swiper(".deptSwiper", {
+    spaceBetween: 20,
+    loop: true,
+    navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+},
+    speed: 650,
+    breakpoints: {
+    0: {
+    slidesPerView: 1.2,
+},
+    576: {
+    slidesPerView: 2,
+},
+    992: {
+    slidesPerView: 3,
+}
+}
+});
+</script>
+{% endblock %}
